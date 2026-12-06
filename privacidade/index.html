@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Política de Privacidade – Post Scheduler</title>
+  <meta name="description" content="Política de privacidade do Post Scheduler, ferramenta pessoal de agendamento de vídeos.">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#111111" media="(prefers-color-scheme: dark)">
+  <!-- Sem Analytics nesta página. -->
+  <style>
+    :root { color-scheme: light dark; --bg: #ffffff; --text: #111111; --muted: #5c5c5c; --focus: #e2262b; }
+    @media (prefers-color-scheme: dark) { :root { --bg: #111111; --text: #ffffff; --muted: #a8a8a8; } }
+    * { box-sizing: border-box; margin: 0; }
+    body {
+      background: var(--bg); color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6; -webkit-font-smoothing: antialiased;
+    }
+    .page {
+      max-width: 640px; margin: 0 auto;
+      padding: 48px max(20px, env(safe-area-inset-right)) max(48px, env(safe-area-inset-bottom)) max(20px, env(safe-area-inset-left));
+    }
+    h1 { font-family: Georgia, "Times New Roman", serif; font-size: 32px; font-weight: 400; line-height: 1.2; }
+    h2 { font-size: 18px; margin-top: 32px; }
+    p, ul { margin-top: 12px; }
+    ul { padding-left: 20px; }
+    li + li { margin-top: 6px; }
+    .updated { color: var(--muted); margin-top: 8px; font-size: 14px; }
+    a { color: inherit; text-underline-offset: 2px; }
+    a:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <h1>Política de Privacidade do Post Scheduler</h1>
+    <p class="updated">Última atualização: 6 de dezembro de 2026</p>
+
+    <p>O Post Scheduler é uma ferramenta de uso pessoal, criada e operada por Camilo (<a href="/links/">esse.camilo</a>), para agendar a publicação de vídeos curtos nas próprias contas dele no YouTube, no Instagram e no TikTok. Ela não é oferecida ao público.</p>
+
+    <h2>Quais dados são acessados</h2>
+    <ul>
+      <li><strong>YouTube (Google):</strong> permissão para enviar vídeos ao canal conectado (escopo <code>youtube.upload</code>).</li>
+      <li><strong>Instagram:</strong> nome de usuário e ID da conta profissional, e permissão para publicar Reels.</li>
+      <li><strong>TikTok:</strong> nome de exibição e ID da conta, e permissão para enviar vídeos à caixa de rascunhos.</li>
+    </ul>
+    <p>Além disso, o app guarda os vídeos, títulos, legendas e horários que o próprio usuário agenda.</p>
+
+    <h2>Onde os dados ficam</h2>
+    <p>Tudo é armazenado <strong>apenas no computador do usuário</strong>, num banco de dados local acessível só pela conta dele no sistema. Não há servidor na nuvem e nenhum dado é enviado ao desenvolvedor.</p>
+
+    <h2>Com quem os dados são compartilhados</h2>
+    <p>Os dados não são vendidos, cedidos nem usados para publicidade. Eles saem do computador só para:</p>
+    <ul>
+      <li>as APIs oficiais do YouTube, do Instagram e do TikTok, para publicar o conteúdo que o usuário agendou;</li>
+      <li>um túnel temporário da Cloudflare, que fica aberto só durante a publicação no Instagram para a plataforma baixar o vídeo.</li>
+    </ul>
+
+    <h2>Serviços do Google</h2>
+    <p>O uso e a transferência de informações recebidas das APIs do Google seguem a <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de dados do usuário dos serviços de API do Google</a>, incluindo os requisitos de uso limitado. Ao conectar o YouTube, você concorda com os <a href="https://www.youtube.com/t/terms">Termos de Serviço do YouTube</a> e com a <a href="https://policies.google.com/privacy">Política de Privacidade do Google</a>.</p>
+
+    <h2>Como revogar o acesso e apagar os dados</h2>
+    <ul>
+      <li>No app, o botão <strong>Desconectar</strong> apaga do computador o token daquela plataforma, e excluir um post apaga a cópia local do vídeo.</li>
+      <li>Google: <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+      <li>Instagram: Configurações → Apps e sites.</li>
+      <li>TikTok: Configurações e privacidade → Segurança → Apps e serviços.</li>
+    </ul>
+
+    <h2>Contato</h2>
+    <p>Dúvidas sobre esta política: <a href="https://www.instagram.com/esse.camilo">@esse.camilo no Instagram</a>.</p>
+  </main>
+</body>
+</html>
