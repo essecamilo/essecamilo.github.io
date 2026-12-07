@@ -33,8 +33,6 @@
       min-height: 48px; border: 0; border-radius: 14px; background: var(--surface); color: var(--surface-text);
       font: inherit; font-weight: 500; cursor: pointer;
     }
-    .secondary { display: flex; align-items: center; justify-content: center; min-height: 44px; color: var(--muted); font-size: 14px; text-underline-offset: 2px; }
-    .secondary:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
     button:focus-visible, textarea:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
     @media (hover: hover) { button:hover { background: var(--focus); } }
     [hidden] { display: none !important; }
@@ -43,11 +41,10 @@
 <body>
   <main class="page">
     <h1 id="title">Quase lá</h1>
-    <p id="intro">Copie o endereço abaixo e cole na janela de conexão do Post Scheduler, que ficou aberta na planilha.</p>
+    <p id="intro">Copie o endereço abaixo e cole no Post Scheduler para concluir a conexão.</p>
     <textarea id="url" readonly aria-label="Endereço de retorno"></textarea>
     <button id="copy" type="button">Copiar endereço</button>
-    <a id="finish" class="secondary" href="http://localhost:3333/">Usando o app local neste computador? Concluir nele</a>
-    <p class="muted">O código expira em poucos minutos e só funciona junto com o segredo do app, que só você tem.</p>
+    <p class="muted">O código expira em poucos minutos.</p>
   </main>
 
   <script>
@@ -55,10 +52,7 @@
       var params = new URLSearchParams(location.search);
       var field = document.getElementById('url');
       var button = document.getElementById('copy');
-      var finish = document.getElementById('finish');
       field.value = location.href;
-      // Leva código e state para o app local, que confere o state antes de trocar o código.
-      finish.href = 'http://localhost:3333/oauth/retorno' + location.search;
 
       if (params.get('error')) {
         document.getElementById('title').textContent = 'A conexão não foi autorizada';
@@ -66,14 +60,12 @@
           (params.get('error_description') || params.get('error')) + '. Volte ao Post Scheduler e tente de novo.';
         field.hidden = true;
         button.hidden = true;
-        finish.hidden = true;
       } else if (!params.get('code')) {
         document.getElementById('title').textContent = 'Nada para conectar';
         document.getElementById('intro').textContent =
-          'Esta página recebe o retorno do login do Instagram e do TikTok. Comece pelo botão Conectar no Post Scheduler.';
+          'Comece pela opção Conectar no Post Scheduler.';
         field.hidden = true;
         button.hidden = true;
-        finish.hidden = true;
       }
 
       button.addEventListener('click', function () {
