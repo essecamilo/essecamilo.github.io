@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Página não encontrada – Camilo</title>
+  <meta name="robots" content="noindex">
+  <!-- O GitHub Pages mostra esta página em qualquer endereço que não existe, então os caminhos precisam começar com "/". -->
+  <link rel="icon" href="/links/foto.jpg">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#111111" media="(prefers-color-scheme: dark)">
+  <!-- Sem Analytics nesta página. -->
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #ffffff;
+      --text: #111111;
+      --surface: #4a4a4a;
+      --surface-text: #ffffff;
+      --focus: #e2262b;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111111;
+        --text: #ffffff;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 32px;
+      width: 100%;
+      max-width: 500px;
+      min-height: 100vh;
+      min-height: 100dvh;
+      margin: 0 auto;
+      padding: 48px max(20px, env(safe-area-inset-right)) max(48px, env(safe-area-inset-bottom)) max(20px, env(safe-area-inset-left));
+      text-align: center;
+    }
+
+    h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 32px;
+      font-weight: 400;
+      line-height: 1.2;
+    }
+
+    .message {
+      margin-top: 8px;
+    }
+
+    .link {
+      display: block;
+      padding: 16px;
+      border-radius: 14px;
+      background: var(--surface);
+      color: var(--surface-text);
+      font-weight: 500;
+      text-decoration: none;
+      transition: background-color 0.15s;
+    }
+
+    .link:focus-visible {
+      outline: 2px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    .link:active {
+      background: var(--focus);
+    }
+
+    @media (hover: hover) {
+      .link:hover {
+        background: var(--focus);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .link {
+        transition: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header>
+      <h1>Página não encontrada</h1>
+      <p class="message">O endereço pode ter mudado ou estar errado.</p>
+    </header>
+
+    <a class="link" href="/links/">Ver os links do Camilo</a>
+  </main>
+</body>
+</html>
