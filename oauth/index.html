@@ -54,10 +54,11 @@
       var button = document.getElementById('copy');
       field.value = location.href;
 
+      // O texto é fixo: qualquer pessoa pode montar um link com outra descrição de erro.
       if (params.get('error')) {
         document.getElementById('title').textContent = 'A conexão não foi autorizada';
         document.getElementById('intro').textContent =
-          (params.get('error_description') || params.get('error')) + '. Volte ao Post Scheduler e tente de novo.';
+          'Volte ao Post Scheduler e tente de novo.';
         field.hidden = true;
         button.hidden = true;
       } else if (!params.get('code')) {
